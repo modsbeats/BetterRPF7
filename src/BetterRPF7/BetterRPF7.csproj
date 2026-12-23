@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>BetterRPF7</RootNamespace>
+    <AssemblyName>BetterRPF7</AssemblyName>
+    <ApplicationIcon>BetterRPF7.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>en;es</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BetterRPF7.Core\BetterRPF7.Core.csproj" />
+    <ProjectReference Include="..\..\external\CodeWalker.Core\CodeWalker.Core.csproj" />
+  </ItemGroup>
+
+  <!-- External tools + native LZX decoder are copied next to the exe -->
+  <ItemGroup>
+    <None Include="..\..\tools\**\*" Link="tools\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Content Include="BetterRPF7.ico" />
+    <None Include="..\..\native\bin\lzx.dll" Condition="Exists('..\..\native\bin\lzx.dll')">
+      <Link>lzx.dll</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

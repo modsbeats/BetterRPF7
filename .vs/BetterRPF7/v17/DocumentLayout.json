@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\betterrpf7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\betterrpf7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\xmlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\xmlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\ybdfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\ybdfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\textureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\textureservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\cutsceneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\cutsceneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\codewalkerarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\codewalkerarchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\audioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\audioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\animationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\animationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\services\\worldservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\services\\worldservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\views\\modelviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\views\\modelviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|c:\\users\\anton\\downloads\\betterrpf7_fixed (7)\\betterrpf7\\src\\betterrpf7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01E3B61-DB09-4D1C-A0DE-9EFED9FA2B13}|src\\BetterRPF7\\BetterRPF7.csproj|solutionrelative:src\\betterrpf7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BetterRPF7",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\BetterRPF7.csproj",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\BetterRPF7.csproj",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\BetterRPF7.csproj",
+              "RelativeToolTip": "src\\BetterRPF7\\BetterRPF7.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T21:31:56.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "YbdFile.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\YbdFile.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\YbdFile.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\YbdFile.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\YbdFile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:59.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XmlService.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\XmlService.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\XmlService.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\XmlService.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\XmlService.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAmwMUAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:56.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextureService.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\TextureService.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\TextureService.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\TextureService.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\TextureService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:53.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CutsceneService.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\CutsceneService.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\CutsceneService.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\CutsceneService.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\CutsceneService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:47.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CodeWalkerArchive.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\CodeWalkerArchive.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\CodeWalkerArchive.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\CodeWalkerArchive.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\CodeWalkerArchive.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:44.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AudioService.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AudioService.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\AudioService.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AudioService.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\AudioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:41.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AppSettings.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AppSettings.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:49:25.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnimationService.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AnimationService.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\AnimationService.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\AnimationService.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\AnimationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:48:59.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorldServices.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\WorldServices.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Services\\WorldServices.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Services\\WorldServices.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Services\\WorldServices.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwJYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:47:14.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ModelViewer.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Views\\ModelViewer.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\Views\\ModelViewer.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\Views\\ModelViewer.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\Views\\ModelViewer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:46:35.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "src\\BetterRPF7\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Anton\\Downloads\\BetterRPF7_fixed (7)\\BetterRPF7\\src\\BetterRPF7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "src\\BetterRPF7\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:44:57.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

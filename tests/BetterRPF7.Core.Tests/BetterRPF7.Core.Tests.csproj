@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\BetterRPF7.Core\BetterRPF7.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- the big-endian reader / writer used by CodeWalker's RelFile for console files (no other dependencies) -->
+    <Compile Include="..\..\external\CodeWalker.Core\GameFiles\FileTypes\RelByteOrder.cs" Link="RelByteOrder.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="samples\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\bin\Release\netstandard2.0\ShadersGen9Conversion.xml
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\bin\Release\netstandard2.0\strings.txt
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\bin\Release\netstandard2.0\CodeWalker.Core.deps.json
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\bin\Release\netstandard2.0\CodeWalker.Core.dll
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\bin\Release\netstandard2.0\CodeWalker.Core.pdb
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.csproj.AssemblyReference.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.Properties.Resources.resources
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.csproj.GenerateResource.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.AssemblyInfoInputs.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.AssemblyInfo.cs
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.csproj.CoreCompileInputs.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.dll
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\external\CodeWalker.Core\obj\Release\netstandard2.0\CodeWalker.Core.pdb

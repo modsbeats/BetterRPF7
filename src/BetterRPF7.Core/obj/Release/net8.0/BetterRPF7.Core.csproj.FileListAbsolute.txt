@@ -1,0 +1,11 @@
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\bin\Release\net8.0\BetterRPF7.Core.deps.json
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\bin\Release\net8.0\BetterRPF7.Core.dll
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\bin\Release\net8.0\BetterRPF7.Core.pdb
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.AssemblyInfoInputs.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.AssemblyInfo.cs
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.csproj.CoreCompileInputs.cache
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.dll
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\refint\BetterRPF7.Core.dll
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\BetterRPF7.Core.pdb
+C:\Users\Anton\Downloads\BetterRPF7_fixed (7)\BetterRPF7\src\BetterRPF7.Core\obj\Release\net8.0\ref\BetterRPF7.Core.dll
