@@ -76,6 +76,7 @@ BetterRPF7 thanks the developers and projects that make it possible:
 - **[CodeWalker](https://github.com/dexyfex/CodeWalker)** by dexyfex - game file parsing and resource support.
 - **[vgmstream](https://github.com/vgmstream/vgmstream)** - streaming audio decoding support.
 - **[FFmpeg](https://ffmpeg.org/)** - audio and media processing support.
+- **xma2encode** - Xbox 360 XMA2 audio encoding support.
 
 Their licenses and notices must remain with their respective files. See:
 
