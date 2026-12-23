@@ -2,6 +2,11 @@
 
 BetterRPF7 is a Windows archive editor for Rockstar RPF7 game archives. It supports viewing and managing game assets from PC, Xbox 360, and PlayStation 3 releases, including models, maps, textures, animations, audio, and cutscenes.
 
+<img width="1917" height="1025" alt="Screenshot 2026-12-23 185105" src="https://github.com/user-attachments/assets/45933704-bc5d-4d0a-a625-9644c18eb95f" />
+
+A Example a 3D View on Xbox 360 Model.
+
+
 ## Features
 
 - Browse RPF archives and navigate folders and files
