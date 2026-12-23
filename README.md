@@ -68,9 +68,16 @@ Run the core test utility:
 dotnet run --project tests/BetterRPF7.Core.Tests/BetterRPF7.Core.Tests.csproj -c Release
 ```
 
-## Third-party software
+## Thanks and credits
 
-BetterRPF7 includes or integrates third-party components and tools. Their licenses and notices must remain with their respective files. See:
+BetterRPF7 thanks the developers and projects that make it possible:
+
+- **GTA Converter** - an application by modsbeats used for game asset conversion workflows.
+- **[CodeWalker](https://github.com/dexyfex/CodeWalker)** by dexyfex - game file parsing and resource support.
+- **[vgmstream](https://github.com/vgmstream/vgmstream)** - streaming audio decoding support.
+- **[FFmpeg](https://ffmpeg.org/)** - audio and media processing support.
+
+Their licenses and notices must remain with their respective files. See:
 
 - `external/CodeWalker.NOTICE.txt`
 - `tools/vgmstream/COPYING`
